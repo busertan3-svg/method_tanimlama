@@ -1,0 +1,14 @@
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\bin\Debug\net10.0\metot_tanimlama.exe
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\bin\Debug\net10.0\metot_tanimlama.deps.json
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\bin\Debug\net10.0\metot_tanimlama.runtimeconfig.json
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\bin\Debug\net10.0\metot_tanimlama.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\bin\Debug\net10.0\metot_tanimlama.pdb
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.AssemblyInfoInputs.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.AssemblyInfo.cs
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.csproj.CoreCompileInputs.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\refint\metot_tanimlama.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.pdb
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\metot_tanimlama.genruntimeconfig.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\metot_tanimlama\obj\Debug\net10.0\ref\metot_tanimlama.dll
